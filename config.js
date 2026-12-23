@@ -1,0 +1,1 @@
+window.KRIK_API='';
